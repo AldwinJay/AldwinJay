@@ -4,14 +4,19 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>DWIN Solutions</title>
-  <meta name="description" content="DWIN Solutions — Portfolio showcasing projects, skills, and content. Built with love, passion and perseverance." />
-  <meta name="author" content="DWIN" />
+  <meta name="description" content="DWIN Solutions offers desktop PC care and optimization, digital development, AI solutions, and technical prototyping in Polangui, Albay." />
+  <meta name="author" content="DWIN Solutions" />
   <meta name="theme-color" content="#071024" />
   <!-- Open Graph -->
   <meta property="og:title" content="DWIN Solutions" />
-  <meta property="og:description" content="DWIN Solutions — Portfolio showcasing projects, skills, and content. Built with love, passion and perseverance." />
+  <meta property="og:description" content="Desktop PC care and optimization, digital development, AI solutions, and technical prototyping from DWIN Solutions." />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="/assets/hero-share.png" />
+  <meta property="og:url" content="https://dwin.is-a.dev" />
+  <meta property="og:image" content="https://dwin.is-a.dev/assets/hero-share.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="DWIN Solutions services in Polangui, Albay" />
+  <meta name="twitter:card" content="summary_large_image" />
 
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>Ð</text></svg>"> 
 
@@ -34,7 +39,7 @@
 
     header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
     .brand{display:flex;align-items:center;gap:12px}
-    .logo{width:56px;height:56px;display:grid;place-items:center;border-radius:12px;background:linear-gradient(135deg,#042233,#063444);/*box-shadow:0 6px 20px rgba(2,20,35,0.6);*/font-weight:700;font-family:var(--mono);letter-spacing:1px}
+    .logo{width:56px;height:56px;display:block;object-fit:contain;flex:0 0 56px}
     .brand h1{font-size:18px;margin:0}
     .brand p{margin:0;font-size:12px;color:var(--muted)}
 
@@ -49,22 +54,30 @@
     .intro{padding:28px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);border-radius:16px;/*box-shadow:0 8px 30px rgba(2,16,28,0.6);backdrop-filter: blur(6px)*/}
     .intro h2{margin:0 0 8px;font-size:34px;line-height:1.02}
     .intro p.lead{margin:0 0 18px;color:var(--muted);font-size:15px}
-    .badges{display:flex;gap:10px;flex-wrap:wrap}
-    .badge{padding:8px 12px;border-radius:999px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.03);font-size:13px}
 
     .device-mock{position:relative;padding:18px;background:linear-gradient(180deg,#07182b,#051226);border-radius:18px;border:1px solid rgba(255,255,255,0.04);/*box-shadow:0 18px 60px rgba(0,0,0,0.6)*/}
     .device-screen{width:100%;height:520px;border-radius:12px;background:linear-gradient(180deg,#021524 0%, rgba(2,20,36,0.4) 60%), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="%2300f5c4" stop-opacity="0.05"/><stop offset="1" stop-color="%23fff" stop-opacity="0"/></linearGradient></defs><rect width="100%" height="100%" fill="none"/><g fill="none" stroke="rgba(0,245,196,0.07)" stroke-width="1"><path d="M0 360 C150 260 350 260 800 360"/><path d="M0 320 C250 220 450 220 800 320"/></g></svg>');background-size:cover;display:flex;flex-direction:column;gap:12px;padding:18px;/*box-shadow:inset 0 0 60px rgba(0,0,0,0.4)*/}
 
     .screen-top{display:flex;justify-content:space-between;align-items:center}
     .screen-title{font-weight:700;font-size:16px}
-    .screen-meta{font-size:12px;color:var(--muted)}
 
     .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:8px}
     .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,0.03);font-size:13px}
 
     /* Sections */
     section{margin:36px 0}
-    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .services-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .service-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+    .service-head h4{margin:0}
+    .service-icon{width:44px;height:44px;flex:0 0 44px;display:grid;place-items:center;border:1px solid currentColor;border-radius:12px;background:rgba(255,255,255,0.025)}
+    .service-icon svg{width:27px;height:27px;display:block;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    .service-device .service-icon{color:#73e44c}
+    .service-development .service-icon{color:#37a7ff}
+    .service-ai .service-icon{color:#bb78ff}
+    .service-prototype .service-icon{color:#21d5c4}
+    .affiliation-row{display:flex;align-items:center;gap:12px;margin-top:10px}
+    .bpap-logo{width:68px;height:68px;flex:0 0 68px;object-fit:contain;background:#fff;border-radius:8px;padding:4px}
+    .affiliation-name{display:block}
     .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
     .skill-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
     .skill-card h4{margin:0 0 6px}
@@ -93,6 +106,7 @@
       .hero{grid-template-columns:1fr;gap:18px}
       .device-screen{height:360px}
       .cards{grid-template-columns:1fr}
+      .services-grid{grid-template-columns:1fr}
       .projects-grid,.skills{grid-template-columns:1fr}
       nav{overflow:auto;white-space:nowrap;padding-bottom:6px}
     }
@@ -112,19 +126,20 @@
   <div class="container">
     <header>
       <div class="brand">
-        <div class="logo">Đ</div>
+        <img class="logo" src="assets/dwin-logo.png" alt="DWIN logo" width="56" height="56" />
         <div>
-          <h1>DWIN</h1>
-          <p class="muted">App Developer • Blockchain Specialist • AI & Cybersecurity Enthusiast • Data Privacy Advocate</p>
+          <h1>DWIN Solutions</h1>
+          <p class="muted">Technology. Innovation. Solutions.</p>
         </div>
       </div>
 
       <nav>
         <a href="#home">🏠 Home</a>
         <a href="#about">ℹ️ About</a>
-        <a href="#skills">⚙️ Skills</a>
-        <a href="#projects">🧠 Projects</a>
-        <a href="#content">📚 Content</a>
+        <a href="#services">🧰 Services</a>
+        <!-- <a href="#skills">⚙️ Skills</a> -->
+        <!-- <a href="#projects">🧠 Projects</a> -->
+        <!-- <a href="#content">📚 Content</a> -->
         <a href="#contact" class="cta">📲 Contact</a>
       </nav>
     </header>
@@ -133,63 +148,52 @@
       <section class="hero">
         <div class="intro">
           <h2>Hi, I’m <span style="color:var(--accent)">DWIN</span> 👋</h2>
-          <p class="lead"><!-- ISC² Candidate • -->I build tools, write systems, and create content that teaches, secures, and scales. My work blends software development, cybersecurity, and community empowerment.</p>
-
-          <div class="badges">
-            <span class="badge">Web/Mobile Apps</span>
-            <span class="badge">Desktop Programs</span>
-            <span class="badge">Business Solutions</span>
-            <span class="badge">Workflow Tools</span>
-            <span class="badge">AI Chatbots</span>
-            <span class="badge">Community Projects</span>
-            <span class="badge">Learning Materials</span>
-            <!-- <span class="badge">Security Playbooks</span> -->
-          </div>
+          <p class="lead">Through DWIN Solutions, I offer practical technology services for individuals, businesses, and communities.</p>
 
           <div style="margin-top:18px;display:flex;gap:12px;align-items:center">
-            <a class="btn" href="#projects">Explore Projects</a>
+            <a class="btn" href="#services">Explore Services</a>
             <!--<a class="ghost" href="/resume.pdf" download>Download Resume</a>-->
-            <a class="muted small" href="#contact">Hire me →</a>
+            <a class="muted small" href="#contact">Discuss a project →</a>
           </div>
 
-          <div style="margin-top:20px" class="muted small">Based in the Philippines • Open to remote collaboration</div>
+          <div style="margin-top:20px" class="muted small">Based in Polangui, Albay • Remote collaboration available for digital projects</div>
         </div>
 
         <div class="device-mock accent">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
-            <div class="muted small">Live Demo • Portfolio</div>
-            <div class="pill">Status: Online</div>
+            <div class="muted small">Portfolio Snapshot</div>
           </div>
 
           <div class="device-screen">
             <div class="screen-top">
-              <div class="screen-title">DWIN — Dashboard</div>
-              <div class="screen-meta">Last update: Sep 7, 2025</div>
+              <div class="screen-title">DWIN Solutions — Services &amp; Apps</div>
             </div>
 
             <div class="cards" role="list">
-              <div class="card" role="listitem">
+              <!-- <div class="card" role="listitem">
                 <div style="font-weight:700">Active Projects</div>
-                <div class="muted small">5 • 3 live</div>
+                <div class="muted small">8 • 5 live</div>
+              </div> -->
+              <div class="card" role="listitem">
+                <div style="font-weight:700">Services</div>
+                <div class="muted small">04</div>
               </div>
               <!--<div class="card" role="listitem">
                 <div style="font-weight:700">Streams</div>
                 <div class="muted small">Weekly • Community</div>
               </div>-->
               <div class="card" role="listitem">
-                <div style="font-weight:700">Mobile App</div>
-                <div class="muted small">
-                  <span><a href="https://www.facebook.com/share/p/19L8djzU3B/" target="_blank">Focused CSE Reviewer App</a></span>
-                </div>
+                <div style="font-weight:700">Mobile Apps</div>
+                <div class="muted small">02</div>
               </div>
               <div class="card" role="listitem">
                 <div style="font-weight:700">Desktop Apps</div>
-                <div class="muted small">
-                  <span>Focused CSE Desktop Companion<br><br>CyberPandong PC Drive Cleaner</span>
-                </div>
+                <div class="muted small">02</div>
               </div>
             </div>
 
+            <!-- Temporarily paused while the CSEnotes preview is unavailable. -->
+            <template id="paused-quick-preview">
             <div style="margin-top:auto;display:flex;align-items:center;justify-content:space-between">
               <div class="muted small">Quick Preview</div>
               <div style="display:flex;gap:8px">
@@ -200,6 +204,7 @@
                 <div class="pill">YouTube</div>-->
               </div>
             </div>
+            </template>
 
           </div>
         </div>
@@ -210,38 +215,90 @@
         <div style="display:flex;gap:20px;align-items:flex-start">
           <div style="flex:1">
             <h3>ℹ️ About Me</h3>
-            <p class="muted">I combine practical cybersecurity, data privacy, software development, and AI to build tools and resources that help learners, teams, and communities grow. <!--My work focuses on secure-by-design practices, red-team/blue-team exercises, and applying AI to automate security operations.--></p>
+            <p class="muted">I work across software development, blockchain, cybersecurity, data privacy, and AI. I build practical tools and resources for learners, teams, businesses, and communities.</p>
 
             <div style="margin-top:14px">
-              <a class="btn" href="#contact">Work With Me</a>
+              <a class="btn" href="#contact">Contact DWIN Solutions</a>
             </div>
           </div>
 
           <aside style="width:320px;background:var(--card);padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.02)">
-            <div style="display:flex;gap:12px;align-items:center">
-              <div style="width:72px;height:72px;border-radius:12px;background:linear-gradient(135deg,#022 0%, #024 100%);display:grid;place-items:center;font-weight:700">Đ</div>
-              <div>
-                <div style="font-weight:700">DWIN</div>
-                <div class="muted small">Web/Mobile/Desktop Apps • Blockchain • AI • Cybersecurity • Data Privacy</div>
-              </div>
-            </div>
-
             <div style="margin-top:14px;font-size:13px;color:var(--muted)">
-              <strong>Top skills</strong>
-              <div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap">
-                <span class="pill">App Development</span>
-                <span class="pill">Blue Teaming</span>
-                <!--<span class="pill">Data Privacy</span>-->
-                <span class="pill">Blockchain Technology</span>
-                <span class="pill">Continuous Learning</span>
-                <!--<span class="pill">Red Teaming</span>
-                <span class="pill">Threat Modelling</span>-->
+              <strong>Member of</strong>
+              <div class="affiliation-row">
+                <img class="bpap-logo" src="assets/bpap-logo.png" alt="BPAP logo" width="68" height="68" />
+                <div>
+                  <div style="font-weight:700">BPAP</div>
+                  <a class="small affiliation-name" href="https://blockchainph.org/" target="_blank" rel="noopener">Blockchain Practitioners Association of the Philippines</a>
+                </div>
               </div>
             </div>
           </aside>
         </div>
       </section>
 
+      <!-- Services -->
+      <section id="services">
+        <h3>🧰 Services</h3>
+        <div class="services-grid" style="margin-top:12px">
+          <article class="skill-card service-card service-device">
+            <div class="service-head">
+              <span class="service-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="7" width="27" height="20" rx="2"/><path d="M17.5 27v5m-7 3h14m-7-3v-5"/><rect x="35" y="10" width="9" height="27" rx="2"/><circle cx="39.5" cy="15" r="1"/></svg></span>
+              <h4>Device Care &amp; Optimization</h4>
+            </div>
+            <p class="muted small"><strong>Better Care. Optimized Performance.</strong></p>
+            <p class="muted small">Device care, maintenance, diagnostics, system housekeeping, and performance optimization for desktop PCs and peripherals.</p>
+          </article>
+          <article class="skill-card service-card service-development">
+            <div class="service-head">
+              <span class="service-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="7" width="38" height="34" rx="3"/><path d="M5 15h38m-29 9 4 4-4 4m12 0h7"/></svg></span>
+              <h4>Digital Development</h4>
+            </div>
+            <p class="muted small"><strong>Turning Ideas into Digital Solutions.</strong></p>
+            <p class="muted small">Development of customized digital applications and systems designed to address individual, organizational, academic, and business needs.</p>
+            <ul class="muted small" style="padding-left:18px;margin:10px 0 0;line-height:1.7">
+              <li>Websites &amp; Online Platforms</li>
+              <li>Mobile Applications</li>
+              <li>Desktop Applications</li>
+              <li>Business &amp; Management Systems</li>
+              <li>Customized Online Solutions</li>
+            </ul>
+          </article>
+          <article class="skill-card service-card service-ai">
+            <div class="service-head">
+              <span class="service-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="13" y="13" width="22" height="22" rx="5"/><path d="M18 6v7m6-7v7m6-7v7m-12 22v7m6-7v7m6-7v7M6 18h7m-7 6h7m-7 6h7m22-12h7m-7 6h7m-7 6h7"/><path d="m20 27 4-7 4 7m-6-2h4"/></svg></span>
+              <h4>AI &amp; Emerging Technology</h4>
+            </div>
+            <p class="muted small"><strong>Building Smarter Digital Possibilities.</strong></p>
+            <p class="muted small">Development and integration of intelligent and emerging technologies to support automation, productivity, and innovation.</p>
+            <ul class="muted small" style="padding-left:18px;margin:10px 0 0;line-height:1.7">
+              <li>AI-Powered Applications</li>
+              <li>AI Chatbots &amp; Virtual Assistants</li>
+              <li>AI Tools &amp; Task Automation</li>
+              <li>Blockchain Solutions</li>
+              <li>New Technology Projects</li>
+            </ul>
+          </article>
+          <article class="skill-card service-card service-prototype">
+            <div class="service-head">
+              <span class="service-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M18 34c0-4-7-7-7-15a13 13 0 0 1 26 0c0 8-7 11-7 15H18Z"/><path d="M19 38h10m-8 4h6M24 1v4M5 19H1m46 0h-4M9 6l3 3m24-3-3 3"/></svg></span>
+              <h4>Prototyping &amp; Technical Solutions</h4>
+            </div>
+            <p class="muted small"><strong>From Concepts to Functional Prototypes.</strong></p>
+            <p class="muted small">Technical design and development of digital concepts, applications, and systems for academic, research, entrepreneurial, and organizational projects.</p>
+            <ul class="muted small" style="padding-left:18px;margin:10px 0 0;line-height:1.7">
+              <li>School &amp; Student Projects</li>
+              <li>Thesis &amp; Capstone Projects</li>
+              <li>Business &amp; Research Project Models</li>
+              <li>Application Design &amp; Planning</li>
+              <li>Early-Stage Application Development</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- Temporarily paused at the user's request. -->
+      <template id="paused-skills-section">
       <!-- Skills -->
       <section id="skills">
         <h3>⚙️ Skills & Expertise</h3>
@@ -265,7 +322,10 @@
           </div>
         </div>
       </section>
+      </template>
 
+      <!-- Temporarily paused at the user's request. -->
+      <template id="paused-projects-section">
       <!-- Projects -->
       <section id="projects">
         <h3>🛠️ Projects & Portfolio</h3>
@@ -275,10 +335,10 @@
               <div style="width:78px;height:56px;border-radius:8px;background:linear-gradient(90deg,#012 0%, #024 100%);display:grid;place-items:center">🛡️</div>
               <div>
                 <strong>Blue Team Lab</strong>
-                <div class="muted small">Personal workstation cyberdefense<!--exploit--> development & environment hardening</div>
+                <div class="muted small">Personal cyberdefense lab for workstation protection and environment hardening</div>
               </div>
             </div>
-            <div class="meta"><span>Tools: Antivirus, Firewall, VPN, Veracrypt, Password Managers, MFA, Passkeys, SSO, PNPKI<!--Kali, Metasploit--></span><span><a>Demo (soon)</a></span></div>
+            <div class="meta"><span>Tools: Antivirus, Firewall, VPN, VeraCrypt, Password Managers, MFA, Passkeys, SSO, PNPKI</span><span class="muted">Demo coming soon</span></div>
           </article>
 
           <article class="project">
@@ -289,7 +349,7 @@
                 <div class="muted small">OOP projects and assignments — inventory & utilities, attendance & grading systems</div>
               </div>
             </div>
-            <div class="meta"><span>Tools: Java, Swing, SQL, NetBeans, XAMPP</span><span><a>Demo (soon)</a></span></div>
+            <div class="meta"><span>Tools: Java, Swing, SQL, NetBeans, XAMPP</span><span class="muted">Demo coming soon</span></div>
           </article>
 
           <article class="project">
@@ -309,8 +369,11 @@
           </article>
         </div>
       </section>
+      </template>
 
       <!-- Content Hub -->
+      <!-- Temporarily paused at the user's request; Latest Reel is inside this section. -->
+      <template id="paused-content-hub">
       <section id="content">
         <h3>📚 Content Hub</h3>
         <div style="display:grid;grid-template-columns:2fr 1fr;gap:16px;margin-top:12px">
@@ -363,6 +426,7 @@
           </aside>
         </div>
       </section>
+      </template>
 
       <!-- Achievements -->
       <section id="achievements">
@@ -380,27 +444,27 @@
 
           <div style="min-width:220px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,0.02)">
             <strong>Civil Service Professional</strong>
-            <div class="muted small">Career Service Examination CSE-PPT Professional August 10, 2025 — ELIGIBLE</div>
+            <div class="muted small">Professional Level — August 10, 2025 — Eligible</div>
           </div>
 
           <div style="min-width:220px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,0.02)">
             <strong>Civil Service Subprofessional</strong>
-            <div class="muted small">Career Service Examination CSE-PPT Subprofessional March 2, 2025 — ELIGIBLE</div>
+            <div class="muted small">Subprofessional Level — March 2, 2025 — Eligible</div>
           </div>
 
           <div style="min-width:220px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,0.02)">
-            <strong>Blockchain Technology & Cryptocurrency Specialist (DICT Region I)</strong>
-            <div class="muted small">20-days training + 1 Capstone Project — CERTIFIED</div>
+            <strong>Blockchain Technology & Cryptocurrency Specialist</strong>
+            <div class="muted small">Certified</div>
           </div>
 
           <div style="min-width:220px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,0.02)">
-            <strong>Programming (Java) NC III (TESDA Albay)</strong>
-            <div class="muted small">40-days training + 1 MVP Project + 15-days Supervised Industry Learning (SIL/OJT) — SPECIAL ORDER CERTIFICATE</div>
+            <strong>Programming (Java) NC III</strong>
+            <div class="muted small">Special Order Certificate</div>
           </div>
 
           <div style="min-width:220px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,0.02)">
-            <strong>Computer Systems Servicing CSS NC II (TESDA Albay)</strong>
-            <div class="muted small">40-days training + National Certificate Competency Assestment — CERTIFIED</div>
+            <strong>Computer Systems Servicing CSS NC II</strong>
+            <div class="muted small">Certified</div>
           </div>
         </div>
       </section>
@@ -424,48 +488,15 @@
 
           <aside style="width:320px;min-width:260px;background:var(--card);padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,0.02)">
             <div style="font-weight:700">📲 Contact Info</div>
-            <div class="muted small" style="margin-top:8px">Email: DWINsolutions@outlook.ph</div>
-            <div class="muted small" style="margin-top:8px">CSEnotes Chatbot: </div>
-            <div style="margin-top:12px"><a class="ghost" href="https://m.me/560362517157935" target="_blank">Chat Now</a></div>
+            <div class="muted small" style="margin-top:8px">Email: dwinsolutions@outlook.ph</div>
+            <div style="margin-top:12px"><a class="ghost" href="https://fb.me/DWINsolutions" target="_blank" rel="noopener">Visit DWIN Solutions Facebook Page</a></div>
+            <div style="margin-top:12px"><a class="ghost" href="https://m.me/DWINsolutions" target="_blank" rel="noopener">Message DWIN Solutions</a></div>
             <!--<div class="muted small">GitHub: github.com/yourusername</div>
             <div class="muted small">YouTube: youtube.com/@AlagangDWIN</div>
             <div style="margin-top:12px"><a class="ghost" href="#">Schedule a call</a></div>-->
           </aside>
         </div>
       </section>
-            <br>
-            <br>
-            <br>
-            <br>
-            <br>
-            <br>
-            <br>
-            <br>
-            <br>
-            <br>
-            <br>
-            <br>
-            <br>
-            <br>
-            <br>
-            <br>
-            <br>
-            <br>
-            <br>
-            <br>
-            <br>
-            <br>
-            <br>
-            <br>
-            <br>
-            <br>
-            <br>
-            <br>
-            <br>
-            <br>
-            <br>
-            <br>
-            <br>
     </main>
 
     <!--<footer>
@@ -502,7 +533,6 @@
     });
 
     // Small UI: display date automatically
-    document.querySelectorAll('.screen-meta').forEach(el=>{el.textContent = 'Last update: ' + new Date().toLocaleDateString();});
   </script>
 
   <!-- Structured data -->
@@ -511,25 +541,20 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "DWIN",
-    "url": "https://yourdomain.com",
-    "sameAs": ["https://github.com/yourusername","https://www.youtube.com/@AlagangDWIN"],
-    "jobTitle": "DWIN Solutions",
-    "description": "DWIN Solutions — Portfolio showcasing projects, skills, and content. Built with love, passion and perseverance.",
-    "knowsAbout": ["Cybersecurity","Java","AI","Content Creation"]
+    "url": "https://dwin.is-a.dev",
+    "sameAs": ["https://github.com/AldwinJay","https://fb.me/DWINsolutions"],
+    "memberOf": {
+      "@type": "Organization",
+      "name": "Blockchain Practitioners Association of the Philippines",
+      "alternateName": "BPAP",
+      "url": "https://blockchainph.org/"
+    },
+    "description": "DWIN works across software development, blockchain, cybersecurity, data privacy, and AI, building practical tools and resources.",
+    "knowsAbout": ["Software Development","Blockchain","Cybersecurity","Data Privacy","AI","Desktop PC Care"]
   }
   </script>
 
   <script>
-    // Scroll event for navbar effect
-    window.addEventListener('scroll', function() {
-      const navbar = document.getElementById('navbar');
-      if (window.scrollY > 50) {
-        navbar.classList.add('scrolled');
-      } else {
-        navbar.classList.remove('scrolled');
-      }
-    });
-
     // Highlight active section link in navbar
     const sections = document.querySelectorAll('section');
     const navLinks = document.querySelectorAll('nav a');
